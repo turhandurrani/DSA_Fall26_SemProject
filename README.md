@@ -41,4 +41,4 @@ Run both programs **from the project folder**, because they read `tournament.dat
 | Display | `./build/display` | `./build/display.exe` |
 
 - The display will automatically update within 2 seconds of changes made in the admin terminal
-- Sometimes a save will not occur. This may be due to the tournament.dat file is in use by the display, and no change will be noticed on the display. Simply retry after a moment.
+- Sometimes a save will not occur. This may be due to the tournament.dat file being in use by the display, and no change will be noticed on the display. Simply retry after a moment.
