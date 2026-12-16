@@ -36,6 +36,7 @@ The project contains two programs:
 
 ### Things to Note:
 Run both programs **from the project folder**, because they read `tournament.dat` and `font.ttf` from there. Use two separate terminals:
+
 | ------- |       macOS       |         Windows       |
 | Admin   | `./build/admin`   | `./build/admin.exe`   |
 | Display | `./build/display` | `./build/display.exe` |
