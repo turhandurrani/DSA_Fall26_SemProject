@@ -6,7 +6,6 @@
 #include "Input.h"
 using namespace std;
 
-
 //saves the tournament and says whether it worked
 void commit(Tournament& t){
     if (saveTournament(t, DATA_FILE))
@@ -14,7 +13,6 @@ void commit(Tournament& t){
     else
         cout<<"  ERROR: could not write "<<DATA_FILE<<"\n";
 }
-
 
 /*
 Input: prompt: text to show
@@ -28,12 +26,11 @@ int askTeam(const Tournament& t, const string& prompt){
     return index;
 }
 
-
 //pre-order print: a match, then its two feeder branches indented below it
 static void printNode(const Tournament& t, const BracketNode* node, int depth){
     if (node == nullptr)
         return;
-    for (int i = 0; i < depth; i++)
+    for (int i = 0; i<depth; i++)
         cout<<"    ";
     if (node->matchId == 0)     //leaf: a seeded team
         cout<<t.teams[node->team].stats.name<<"\n";
@@ -104,7 +101,6 @@ static void adminMenu(Tournament& t){
     }
 }
 
-
 static void scorekeeperMenu(Tournament& t){
     while (true){
         cout<<"\n--- Scorekeeper ---\n"
@@ -132,7 +128,6 @@ static void scorekeeperMenu(Tournament& t){
             undoReschedule(t);
     }
 }
-
 
 static void managerMenu(Tournament& t){
     if (t.teamCount == 0){
@@ -165,7 +160,6 @@ static void managerMenu(Tournament& t){
             sortComparison(t);
     }
 }
-
 
 int main(){
     Tournament* t = new Tournament;    //on the heap: it holds 16 teams and is large
