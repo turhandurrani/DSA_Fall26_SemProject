@@ -66,3 +66,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Project data and build output
+tournament.dat
+tournament.dat.tmp
+admin_app
