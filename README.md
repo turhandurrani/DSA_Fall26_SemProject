@@ -16,7 +16,9 @@ The project contains two programs:
 4. Build both programs:
     ``` bash
     cd "/c/path/to/project"
-    mingw32-make CXX=g++ SFML_DIR=/ucrt64
+    mkdir -p build
+    g++ -std=c++17 -Wall -Icommon admin/*.cpp common/*.cpp -o build/admin.exe
+    g++ -std=c++17 -Wall -Icommon display/*.cpp common/*.cpp -o build/display.exe -lsfml-graphics -lsfml-window -lsfml-system
     ```
 
 ### macOS
