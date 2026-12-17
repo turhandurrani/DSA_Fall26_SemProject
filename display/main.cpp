@@ -11,7 +11,7 @@
 
 const std::string DATA_FILE = projectFile("tournament.dat");
 const float POLL_SECONDS = 2.f;
-const float CYCLE_SECONDS = 10.f;
+const float CYCLE_SECONDS = 5.f;
 
 
 /*
